@@ -10,10 +10,8 @@ Full-Stack Developer and Application Developer from Ethiopia 🇪🇹
 - Git & GitHub
 
 ## Projects
-- Microfinance Management System
-- Student Management System
 - Portfolio Website
-- REST API Applications
+
 
 ## Contact
 - Email: danielalemayehu986@gmail.com
